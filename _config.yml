@@ -1,1 +1,4 @@
-theme: jekyll-theme-cayman
+# GitHub Pages (optional Jekyll metadata; site is plain static HTML)
+title: Shubham Takode
+description: Senior Manager – Technology. Software engineering leader open to consulting and leadership roles.
+theme: jekyll-theme-minimal
