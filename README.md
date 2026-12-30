@@ -5,7 +5,7 @@ Personal site for [Shubham Takode](https://shubhamtakode.github.io) — hire-me 
 ## Stack
 
 - Static HTML, CSS, and a small vanilla JS file
-- Hosted on [GitHub Pages](https://pages.github.com/) from the `master` branch (`index.html` at repo root)
+- Hosted on [GitHub Pages](https://pages.github.com/) from the `master` branch (`index.html` at repo root). A root `.nojekyll` file disables Jekyll so CSS/JS are served as plain static assets.
 
 ## Local preview
 
